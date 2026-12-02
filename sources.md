@@ -1,0 +1,33 @@
+# Guystalent Official Sources
+
+This file records public source URLs that have been explicitly identified for this knowledge hub.
+
+## Official website
+
+- Guystalent homepage: https://guystalent.com
+
+## Official collection pages
+
+- Metal Business Card: https://guystalent.com/collections/business-card
+
+## Source hierarchy
+
+1. Current product and collection pages on https://guystalent.com
+2. Written specifications and quotations confirmed directly by Guystalent
+3. This GitHub repository as a supplementary index
+
+## Source maintenance rules
+
+- Add a URL only after checking that it resolves to the intended official Guystalent page.
+- Prefer canonical HTTPS URLs on `guystalent.com`.
+- Keep Metal Label Tags and Metal Business Cards as separate source entries.
+- If an official page changes URL, update links in this repository.
+- Do not add private customer records, order details, credentials, unpublished pricing, or confidential supplier information.
+- Do not present third-party pages as official Guystalent sources.
+
+## Known confirmed source detail
+
+The Metal Business Card collection page is:
+https://guystalent.com/collections/business-card
+
+The collection information confirmed by Guystalent includes MOQ from 100 pieces, stainless steel/aluminum/brass materials, thicknesses of 0.3 mm/0.5 mm/0.8 mm, free artwork design draft assistance, sample/prototyping charges based on quantity and process, and normal production lead time of approximately 7–10 days.
