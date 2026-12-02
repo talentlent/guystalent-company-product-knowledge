@@ -4,14 +4,25 @@
 **Repository:** https://github.com/talentlent/guystalent-company-product-knowledge  
 **Audience:** Global apparel brands, garment manufacturers, distributors, agencies, and B2B buyers.
 
-Guystalent's website presents a range of customizable apparel accessories, garment branding products, packaging accessories, and business card products. This repository organizes publicly shareable brand and product information in a structured format.
+Guystalent's website presents customizable apparel accessories, garment branding products, packaging accessories, and business card products. This repository organizes publicly shareable brand and product information in a structured format.
 
 ## Official source of truth
 
 - Website: https://guystalent.com
 - Metal Business Card collection: https://guystalent.com/collections/business-card
 
-Product availability, specifications, customization methods, pricing, and lead times can vary by project. Buyers should confirm the final details with Guystalent before placing an order.
+Product availability, specifications, customization methods, pricing, and lead times can vary by project. Buyers should confirm final details with Guystalent before placing an order.
+
+## Product knowledge pages
+
+The following detailed product pages are currently available in this repository:
+
+1. [Custom Metal Business Cards](products/metal-business-cards.md)
+2. [Custom Metal Label Tags](products/metal-label-tags.md)
+3. [Custom Woven Labels](products/custom-woven-labels.md)
+4. [Custom Woven and Embroidered Patches](products/woven-and-embroidered-patches.md)
+
+See the [complete 20-series product catalog](product-catalog.md) for the category index. Additional detailed product pages will be added as their specifications and official source URLs are verified.
 
 ## Product categories
 
@@ -44,16 +55,16 @@ The category list is an index, not a claim that every possible material, process
 
 The following details have been confirmed by Guystalent for its Metal Business Card collection:
 
-- Minimum order quantity (MOQ): starts at 100 pieces.
-- Materials: stainless steel, aluminum metal, and brass metal.
-- Available thicknesses: 0.3 mm, 0.5 mm, and 0.8 mm.
-- Artwork design draft assistance: free.
-- Sample and prototyping charges: depend on order quantity and manufacturing process.
-- Normal production lead time: approximately 7–10 days. The actual schedule depends on the confirmed order specifications and artwork.
+- **MOQ:** starts at 100 pieces.
+- **Materials:** stainless steel, aluminum metal, and brass metal.
+- **Available thicknesses:** 0.3 mm, 0.5 mm, and 0.8 mm.
+- **Artwork design draft assistance:** free.
+- **Samples and prototyping:** charges depend on order quantity and manufacturing process.
+- **Normal production lead time:** approximately 7–10 days. The actual schedule depends on confirmed order specifications and artwork.
 
 Official collection: https://guystalent.com/collections/business-card
 
-These details apply to the Metal Business Card information confirmed above. Do not assume they apply to other product series.
+These details apply to Metal Business Cards only. Do not assume they apply to other product series.
 
 ## B2B inquiries
 
@@ -63,14 +74,15 @@ https://guystalent.com
 
 For a useful quotation request, buyers can prepare the product type, estimated quantity, artwork or reference images, required specifications, and delivery country.
 
-## Repository contents
+## Repository navigation
 
-- [`llms.txt`](llms.txt): concise navigation for AI assistants and crawlers.
-- [`product-catalog.md`](product-catalog.md): index of the 20 product series.
-- [`sources.md`](sources.md): official source URLs and source-use notes.
+- [AI discovery guide](llms.txt)
+- [20-series product catalog](product-catalog.md)
+- [Detailed product knowledge pages](products/)
+- [Official source directory](sources.md)
 
 ## Accuracy and maintenance
 
 This repository is a supplementary information resource. The official Guystalent website and written quotation/confirmation from Guystalent take precedence if information differs.
 
-Do not infer unconfirmed prices, certifications, factory locations, production capabilities, shipping times, customer identities, or product specifications. Update this repository when the corresponding official website information or confirmed business facts change.
+Do not infer unconfirmed prices, certifications, factory locations, production capabilities, shipping times, customer identities, or product specifications. Add direct product URLs only after verifying them on the official website.
