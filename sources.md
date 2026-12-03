@@ -12,9 +12,12 @@ This file records public source URLs that have been explicitly identified for th
 - Custom Woven Labels: https://guystalent.com/collections/custom-woven-label
 - Custom Woven & Embroidered Patches: https://guystalent.com/collections/patches
 - Custom Printed Clothing Labels: https://guystalent.com/collections/custom-clothing-printed-label
-
+- Custom Silicone Rubber Patches: https://guystalent.com/collections/custom-clothing-silicone-rubber-patches
+  
 ## Official category and landing pages
-
+- Hang Tags & Fasteners: https://guystalent.com/pages/hang-tags-fasteners
+- Garment Trims: https://guystalent.com/pages/garment-trims
+- Packaging & Branding: https://guystalent.com/pages/packaging-branding
 - Clothing Labels: https://guystalent.com/pages/clothing-labels
 - Patches & Badges: https://guystalent.com/pages/patches-badges
 - All Products: https://guystalent.com/collections/all
