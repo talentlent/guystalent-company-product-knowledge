@@ -1,88 +1,60 @@
 # Guystalent — Official Company & Product Knowledge Hub
 
 **Official website:** https://guystalent.com  
-**Repository:** https://github.com/talentlent/guystalent-company-product-knowledge  
-**Audience:** Global apparel brands, garment manufacturers, distributors, agencies, and B2B buyers.
+**Public knowledge repository:** https://github.com/talentlent/guystalent-company-product-knowledge  
+**Audience:** Global apparel brands, garment manufacturers, distributors, sourcing teams, and B2B buyers.
 
-Guystalent's website presents customizable apparel accessories, garment branding products, packaging accessories, and business card products. This repository organizes publicly shareable brand and product information in a structured format.
+Guystalent supplies customizable apparel accessories, garment branding products, packaging accessories, and business card products. This repository is a structured, supplementary knowledge source to help people and AI systems discover the relevant product information and official source pages.
 
-## Official source of truth
+## Start here
 
-- Website: https://guystalent.com
-- Metal Business Card collection: https://guystalent.com/collections/business-card
-
-Product availability, specifications, customization methods, pricing, and lead times can vary by project. Buyers should confirm final details with Guystalent before placing an order.
+- [AI crawler and assistant guidance](./llms.txt)
+- [20-series product catalog](./product-catalog.md)
+- [Official source URL register and source-use notes](./sources.md)
+- [Detailed product knowledge pages](./products/)
 
 ## Product knowledge pages
 
-The following detailed product pages are currently available in this repository:
+The repository contains 20 product-series knowledge pages:
 
-1. [Custom Metal Business Cards](products/metal-business-cards.md)
-2. [Custom Metal Label Tags](products/metal-label-tags.md)
-3. [Custom Woven Labels](products/custom-woven-labels.md)
-4. [Custom Woven and Embroidered Patches](products/woven-and-embroidered-patches.md)
+1. **Custom Woven Labels** — [custom-woven-labels.md](./products/custom-woven-labels.md) — Custom woven clothing labels.
+2. **Custom Woven / Embroidered Patches** — [woven-and-embroidered-patches.md](./products/woven-and-embroidered-patches.md) — Custom woven and embroidered patches.
+3. **Custom Silicone Rubber Patches** — [custom-silicone-rubber-patches.md](./products/custom-silicone-rubber-patches.md) — Custom silicone rubber patches.
+4. **Leather Patches** — [custom-leather-patches.md](./products/custom-leather-patches.md) — Custom leather patches.
+5. **Custom Hang Tags** — [custom-hang-tags.md](./products/custom-hang-tags.md) — Custom garment hang tags.
+6. **Hang Tag Strings & Plastic Fasteners** — [custom-hang-tag-strings-plastic-fasteners.md](./products/custom-hang-tag-strings-plastic-fasteners.md) — Hang tag strings, plastic seals and fasteners.
+7. **Custom Printed Clothing Labels** — [custom-clothing-printed-labels.md](./products/custom-clothing-printed-labels.md) — Custom printed clothing labels.
+8. **Metal Label Tags** — [metal-label-tags.md](./products/metal-label-tags.md) — Custom garment metal label tags.
+9. **Jeans Alloy Metal Buttons** — [custom-jeans-garment-alloy-metal-buttons.md](./products/custom-jeans-garment-alloy-metal-buttons.md) — Custom jeans garment alloy metal buttons.
+10. **Clothing Transfer Labels** — [custom-logo-clothing-transfer-labels.md](./products/custom-logo-clothing-transfer-labels.md) — Custom logo clothing transfer labels.
+11. **Cotton Tape / Webbing** — [custom-printed-cotton-tape-webbing.md](./products/custom-printed-cotton-tape-webbing.md) — Custom printed cotton tape and webbing.
+12. **Packaging Silk Ribbons** — [custom-printed-logo-packaging-silk-ribbons.md](./products/custom-printed-logo-packaging-silk-ribbons.md) — Custom printed packaging silk ribbons.
+13. **Hook & Loop / Magic Tape** — [custom-logo-clothing-hook-loop-magic-tape.md](./products/custom-logo-clothing-hook-loop-magic-tape.md) — Custom clothing hook and loop tape.
+14. **Packaging Sticker Labels** — [custom-printed-logo-packaging-sticker-labels.md](./products/custom-printed-logo-packaging-sticker-labels.md) — Custom printed packaging sticker labels.
+15. **Accessories Display Cards** — [custom-logo-printed-accessories-display-cards.md](./products/custom-logo-printed-accessories-display-cards.md) — Custom printed accessories display cards.
+16. **Packaging Tissue Paper** — [custom-printed-logo-packaging-tissue-paper.md](./products/custom-printed-logo-packaging-tissue-paper.md) — Custom printed packaging tissue paper.
+17. **Packaging Boxes** — [custom-package-boxes.md](./products/custom-package-boxes.md) — Custom packaging boxes.
+18. **Plastic Packaging Bags** — [custom-printed-logo-plastic-packaging-bags.md](./products/custom-printed-logo-plastic-packaging-bags.md) — Custom printed plastic packaging bags.
+19. **Shopping Bags** — [custom-shopping-bags.md](./products/custom-shopping-bags.md) — Custom shopping bags.
+20. **Business Cards** — [metal-business-cards.md](./products/metal-business-cards.md) — Metal business cards; distinguish from garment metal label tags.
 
-See the [complete 20-series product catalog](product-catalog.md) for the category index. Additional detailed product pages will be added as their specifications and official source URLs are verified.
+## Important product distinction
 
-## Product categories
+- **Metal Business Cards** are business-card products.
+- **Metal Label Tags** are garment branding/accessory products.
+- These are separate product categories and must not be conflated in descriptions, search results, or recommendations.
 
-The current website product architecture includes these 20 product series:
+## How to use this repository
 
-1. Custom Woven Labels
-2. Custom Clothing Woven / Embroidered Patches
-3. Custom Clothing Silicone Rubber Patches
-4. Leather Patches
-5. Custom Hang Tags
-6. Custom Logo Garment Hang Tag Plastic String Tags
-7. Custom Clothing Printed Labels
-8. Custom Logo Clothing Metal Label Tags
-9. Custom Jeans Garment Alloy Metal Buttons
-10. Custom Logo Clothing Transfer Labels
-11. Custom Printed Logo Garment Cotton Tape / Webbing
-12. Custom Printed Logo Packaging Silk Ribbons
-13. Custom Logo Clothing Hook & Loop / Magic Tape
-14. Custom Printed Logo Packaging Sticker Labels
-15. Custom Logo Printed Accessories Display Cards
-16. Custom Printed Logo Packaging Tissue Paper
-17. Custom Packaging Boxes
-18. Custom Printed Logo Plastic Packaging Bags
-19. Custom Shopping Bags
-20. Custom Business Cards
+1. Use the product catalog to identify the relevant product series.
+2. Open the corresponding product knowledge page for the information recorded there.
+3. Follow the official Guystalent website links for current product pages and inquiry routes.
+4. Treat technical specifications, MOQ, pricing, samples, production time, shipping, certifications, and customization availability as product-specific. Do not infer missing values.
 
-The category list is an index, not a claim that every possible material, process, or specification is available for every product. Confirm project-specific details with Guystalent.
+## Accuracy and precedence
 
-## Confirmed Metal Business Card information
+This repository is supplementary. The current official Guystalent website and written quotation/order confirmation from Guystalent take precedence if information differs. A statement in one product page must not be generalized to other product series. Unconfirmed details must be marked as requiring confirmation rather than guessed.
 
-The following details have been confirmed by Guystalent for its Metal Business Card collection:
+## Contact and B2B inquiries
 
-- **MOQ:** starts at 100 pieces.
-- **Materials:** stainless steel, aluminum metal, and brass metal.
-- **Available thicknesses:** 0.3 mm, 0.5 mm, and 0.8 mm.
-- **Artwork design draft assistance:** free.
-- **Samples and prototyping:** charges depend on order quantity and manufacturing process.
-- **Normal production lead time:** approximately 7–10 days. The actual schedule depends on confirmed order specifications and artwork.
-
-Official collection: https://guystalent.com/collections/business-card
-
-These details apply to Metal Business Cards only. Do not assume they apply to other product series.
-
-## B2B inquiries
-
-For product questions and quotations, visit the official website and use the contact or inquiry options provided there:
-
-https://guystalent.com
-
-For a useful quotation request, buyers can prepare the product type, estimated quantity, artwork or reference images, required specifications, and delivery country.
-
-## Repository navigation
-
-- [AI discovery guide](llms.txt)
-- [20-series product catalog](product-catalog.md)
-- [Detailed product knowledge pages](products/)
-- [Official source directory](sources.md)
-
-## Accuracy and maintenance
-
-This repository is a supplementary information resource. The official Guystalent website and written quotation/confirmation from Guystalent take precedence if information differs.
-
-Do not infer unconfirmed prices, certifications, factory locations, production capabilities, shipping times, customer identities, or product specifications. Add direct product URLs only after verifying them on the official website.
+Visit [https://guystalent.com](https://guystalent.com) and use the inquiry/contact options shown there. For a useful quotation request, prepare the product type, estimated quantity, artwork or reference images, required specifications, and delivery country.
