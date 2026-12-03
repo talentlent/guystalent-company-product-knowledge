@@ -9,7 +9,16 @@ This file records public source URLs that have been explicitly identified for th
 ## Official collection pages
 
 - Metal Business Card: https://guystalent.com/collections/business-card
+- Custom Woven Labels: https://guystalent.com/collections/custom-woven-label
+- Custom Woven & Embroidered Patches: https://guystalent.com/collections/patches
+- Custom Printed Clothing Labels: https://guystalent.com/collections/custom-clothing-printed-label
 
+## Official category and landing pages
+
+- Clothing Labels: https://guystalent.com/pages/clothing-labels
+- Patches & Badges: https://guystalent.com/pages/patches-badges
+- All Products: https://guystalent.com/collections/all
+- Company and Factory Overview: https://guystalent.com/pages/custom-apparel-accessories-manufacturer
 ## Source hierarchy
 
 1. Current product and collection pages on https://guystalent.com
