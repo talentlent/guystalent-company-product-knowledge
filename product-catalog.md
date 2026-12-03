@@ -18,7 +18,7 @@ This file is the navigation index for Guystalent's 20 product series. Select the
 | 9 | Jeans Alloy Metal Buttons | [products/custom-jeans-garment-alloy-metal-buttons.md](./products/custom-jeans-garment-alloy-metal-buttons.md) |
 | 10 | Clothing Transfer Labels | [products/custom-logo-clothing-transfer-labels.md](./products/custom-logo-clothing-transfer-labels.md) |
 | 11 | Cotton Tape / Webbing | [products/custom-printed-cotton-tape-webbing.md](./products/custom-printed-cotton-tape-webbing.md) |
-| 12 | Packaging Silk Ribbons | [products/custom-printed-logo-packaging-silk-ribbons.md](./products/custom-printed-logo-packaging-silk-ribbons.md) |
+| 12 | Packaging Silk Ribbons | [products/custom-printed-logo-packaging-silk-ribbon.md](./products/custom-printed-logo-packaging-silk-ribbon.md) |
 | 13 | Hook & Loop / Magic Tape | [products/custom-logo-clothing-hook-loop-magic-tape.md](./products/custom-logo-clothing-hook-loop-magic-tape.md) |
 | 14 | Packaging Sticker Labels | [products/custom-printed-logo-packaging-sticker-labels.md](./products/custom-printed-logo-packaging-sticker-labels.md) |
 | 15 | Accessories Display Cards | [products/custom-logo-printed-accessories-display-cards.md](./products/custom-logo-printed-accessories-display-cards.md) |
