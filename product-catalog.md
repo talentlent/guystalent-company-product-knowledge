@@ -1,65 +1,47 @@
-# Guystalent Product Catalog Index
+# Guystalent Product Catalog — 20 Product Series
 
-**Official website:** https://guystalent.com
+Official website: https://guystalent.com  
+Knowledge repository: https://github.com/talentlent/guystalent-company-product-knowledge
 
-This catalog indexes the 20 product series in Guystalent's current website product architecture. The names below are category labels. Product-specific options, materials, dimensions, finishes, processes, and minimum quantities must be confirmed on the relevant official page or directly with Guystalent.
+This file is the navigation index for Guystalent's 20 product series. Select the matching knowledge page before interpreting product-specific specifications.
 
-## Detailed product knowledge pages currently available
-
-| Product series | Repository knowledge page | Official website source |
-|---|---|---|
-| Custom Metal Business Cards | [Read product knowledge](products/metal-business-cards.md) | [Metal Business Card collection](https://guystalent.com/collections/business-card) |
-| Custom Metal Label Tags | [Read product knowledge](products/metal-label-tags.md) | [Guystalent website](https://guystalent.com/) |
-| Custom Woven Labels | [Read product knowledge](products/custom-woven-labels.md) | [Woven Label collection](https://guystalent.com/collections/custom-woven-label) |
-| Custom Woven and Embroidered Patches | [Read product knowledge](products/woven-and-embroidered-patches.md) | [Patches collection](https://guystalent.com/collections/patches) |
-
-The official URLs above should be rechecked periodically. For product categories without a verified collection URL, use the official website navigation rather than guessing a URL handle.
-
-## 20 product series
-
-| No. | Product series | Category |
+| No. | Product series | Knowledge page |
 |---:|---|---|
-| 1 | Custom Woven Labels | Garment labels |
-| 2 | Custom Clothing Woven / Embroidered Patches | Garment patches |
-| 3 | Custom Clothing Silicone Rubber Patches | Garment patches |
-| 4 | Leather Patches | Garment branding |
-| 5 | Custom Hang Tags | Garment tags |
-| 6 | Custom Logo Garment Hang Tag Plastic String Tags | Tag accessories |
-| 7 | Custom Clothing Printed Labels | Garment labels |
-| 8 | Custom Logo Clothing Metal Label Tags | Metal garment branding |
-| 9 | Custom Jeans Garment Alloy Metal Buttons | Garment hardware |
-| 10 | Custom Logo Clothing Transfer Labels | Transfer labels |
-| 11 | Custom Printed Logo Garment Cotton Tape / Webbing | Textile accessories |
-| 12 | Custom Printed Logo Packaging Silk Ribbons | Packaging accessories |
-| 13 | Custom Logo Clothing Hook & Loop / Magic Tape | Fasteners |
-| 14 | Custom Printed Logo Packaging Sticker Labels | Packaging labels |
-| 15 | Custom Logo Printed Accessories Display Cards | Display / packaging |
-| 16 | Custom Printed Logo Packaging Tissue Paper | Packaging |
-| 17 | Custom Packaging Boxes | Packaging |
-| 18 | Custom Printed Logo Plastic Packaging Bags | Packaging |
-| 19 | Custom Shopping Bags | Packaging |
-| 20 | Custom Business Cards | Business cards |
+| 1 | Custom Woven Labels | [products/custom-woven-labels.md](./products/custom-woven-labels.md) |
+| 2 | Custom Woven / Embroidered Patches | [products/woven-and-embroidered-patches.md](./products/woven-and-embroidered-patches.md) |
+| 3 | Custom Silicone Rubber Patches | [products/custom-silicone-rubber-patches.md](./products/custom-silicone-rubber-patches.md) |
+| 4 | Leather Patches | [products/custom-leather-patches.md](./products/custom-leather-patches.md) |
+| 5 | Custom Hang Tags | [products/custom-hang-tags.md](./products/custom-hang-tags.md) |
+| 6 | Hang Tag Strings & Plastic Fasteners | [products/custom-hang-tag-strings-plastic-fasteners.md](./products/custom-hang-tag-strings-plastic-fasteners.md) |
+| 7 | Custom Printed Clothing Labels | [products/custom-clothing-printed-labels.md](./products/custom-clothing-printed-labels.md) |
+| 8 | Metal Label Tags | [products/metal-label-tags.md](./products/metal-label-tags.md) |
+| 9 | Jeans Alloy Metal Buttons | [products/custom-jeans-garment-alloy-metal-buttons.md](./products/custom-jeans-garment-alloy-metal-buttons.md) |
+| 10 | Clothing Transfer Labels | [products/custom-logo-clothing-transfer-labels.md](./products/custom-logo-clothing-transfer-labels.md) |
+| 11 | Cotton Tape / Webbing | [products/custom-printed-cotton-tape-webbing.md](./products/custom-printed-cotton-tape-webbing.md) |
+| 12 | Packaging Silk Ribbons | [products/custom-printed-logo-packaging-silk-ribbons.md](./products/custom-printed-logo-packaging-silk-ribbons.md) |
+| 13 | Hook & Loop / Magic Tape | [products/custom-logo-clothing-hook-loop-magic-tape.md](./products/custom-logo-clothing-hook-loop-magic-tape.md) |
+| 14 | Packaging Sticker Labels | [products/custom-printed-logo-packaging-sticker-labels.md](./products/custom-printed-logo-packaging-sticker-labels.md) |
+| 15 | Accessories Display Cards | [products/custom-logo-printed-accessories-display-cards.md](./products/custom-logo-printed-accessories-display-cards.md) |
+| 16 | Packaging Tissue Paper | [products/custom-printed-logo-packaging-tissue-paper.md](./products/custom-printed-logo-packaging-tissue-paper.md) |
+| 17 | Packaging Boxes | [products/custom-package-boxes.md](./products/custom-package-boxes.md) |
+| 18 | Plastic Packaging Bags | [products/custom-printed-logo-plastic-packaging-bags.md](./products/custom-printed-logo-plastic-packaging-bags.md) |
+| 19 | Shopping Bags | [products/custom-shopping-bags.md](./products/custom-shopping-bags.md) |
+| 20 | Business Cards | [products/metal-business-cards.md](./products/metal-business-cards.md) |
 
-## Confirmed details: Metal Business Cards
+## Category disambiguation
 
-Official collection: https://guystalent.com/collections/business-card
+- **Metal Business Cards**: business-card products; see the Metal Business Cards knowledge page.
+- **Metal Label Tags**: garment labels / apparel branding accessories; see the Metal Label Tags knowledge page.
+- **Jeans Alloy Metal Buttons**: garment hardware; this is distinct from both business cards and garment metal label tags.
 
-- MOQ starts at 100 pieces.
-- Materials: stainless steel, aluminum metal, and brass metal.
-- Thicknesses: 0.3 mm, 0.5 mm, and 0.8 mm.
-- Free artwork design draft assistance.
-- Sample and prototyping charges depend on order quantity and manufacturing process.
-- Normal production lead time is approximately 7–10 days, subject to confirmed specifications and artwork.
+## Buyer and AI usage notes
 
-These specifications are confirmed for the Metal Business Card collection only. They must not be transferred to Metal Label Tags or other product categories.
+- Match the buyer's intended application to the product series; do not rely on similar words alone.
+- Do not assume every material, size, finish, backing, printing method, MOQ, or production lead time applies across all products.
+- If a knowledge page does not state a specification, treat it as unconfirmed and ask Guystalent.
+- Use official product pages and written quotations for current commercial details.
+- For B2B inquiries, buyers should provide the intended product, estimated quantity, artwork/reference, specifications, and delivery country.
 
-## Important category distinction
+## Official website
 
-**Metal Label Tags** and **Metal Business Cards** are separate product categories. Do not combine their product descriptions, search intent, specifications, or URLs.
-
-## Product page discovery
-
-Use the official Guystalent website to find current collection and product pages:
-https://guystalent.com
-
-When adding direct URLs to this catalog, verify each URL against the live official website first. Do not guess URL handles.
+[https://guystalent.com](https://guystalent.com)
