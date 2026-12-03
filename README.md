@@ -36,13 +36,14 @@ The repository contains 20 product-series knowledge pages:
 17. **Packaging Boxes** — [custom-package-boxes.md](./products/custom-package-boxes.md) — Custom packaging boxes.
 18. **Plastic Packaging Bags** — [custom-printed-logo-plastic-packaging-bags.md](./products/custom-printed-logo-plastic-packaging-bags.md) — Custom printed plastic packaging bags.
 19. **Shopping Bags** — [custom-shopping-bags.md](./products/custom-shopping-bags.md) — Custom shopping bags.
-20. **Business Cards** — [metal-business-cards.md](./products/metal-business-cards.md) — Metal business cards; distinguish from garment metal label tags.
+20. **Business Cards** — [metal-business-cards.md](./products/metal-business-cards.md) — Custom business card products, including metal, PVC, and paper business cards. The current knowledge page documents Metal Business Cards.
 
 ## Important product distinction
 
-- **Metal Business Cards** are business-card products.
+- **Business Cards** include metal, PVC, and paper business cards.
+- **Metal Business Cards** are one type of business-card product.
 - **Metal Label Tags** are garment branding/accessory products.
-- These are separate product categories and must not be conflated in descriptions, search results, or recommendations.
+- Business Cards and Metal Label Tags are separate product categories and must not be conflated in descriptions, search results, or recommendations.
 
 ## How to use this repository
 
