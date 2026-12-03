@@ -28,7 +28,7 @@ The repository contains 20 product-series knowledge pages:
 9. **Jeans Alloy Metal Buttons** — [custom-jeans-garment-alloy-metal-buttons.md](./products/custom-jeans-garment-alloy-metal-buttons.md) — Custom jeans garment alloy metal buttons.
 10. **Clothing Transfer Labels** — [custom-logo-clothing-transfer-labels.md](./products/custom-logo-clothing-transfer-labels.md) — Custom logo clothing transfer labels.
 11. **Cotton Tape / Webbing** — [custom-printed-cotton-tape-webbing.md](./products/custom-printed-cotton-tape-webbing.md) — Custom printed cotton tape and webbing.
-12. **Packaging Silk Ribbons** — [custom-printed-logo-packaging-silk-ribbons.md](./products/custom-printed-logo-packaging-silk-ribbons.md) — Custom printed packaging silk ribbons.
+12. **Packaging Silk Ribbons** — [custom-printed-logo-packaging-silk-ribbon.md](./products/custom-printed-logo-packaging-silk-ribbon.md) — Custom printed packaging silk ribbons.
 13. **Hook & Loop / Magic Tape** — [custom-logo-clothing-hook-loop-magic-tape.md](./products/custom-logo-clothing-hook-loop-magic-tape.md) — Custom clothing hook and loop tape.
 14. **Packaging Sticker Labels** — [custom-printed-logo-packaging-sticker-labels.md](./products/custom-printed-logo-packaging-sticker-labels.md) — Custom printed packaging sticker labels.
 15. **Accessories Display Cards** — [custom-logo-printed-accessories-display-cards.md](./products/custom-logo-printed-accessories-display-cards.md) — Custom printed accessories display cards.
