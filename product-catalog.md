@@ -26,13 +26,12 @@ This file is the navigation index for Guystalent's 20 product series. Select the
 | 17 | Packaging Boxes | [products/custom-package-boxes.md](./products/custom-package-boxes.md) |
 | 18 | Plastic Packaging Bags | [products/custom-printed-logo-plastic-packaging-bags.md](./products/custom-printed-logo-plastic-packaging-bags.md) |
 | 19 | Shopping Bags | [products/custom-shopping-bags.md](./products/custom-shopping-bags.md) |
-| 20 | Business Cards | [products/metal-business-cards.md](./products/metal-business-cards.md) |
-
+| 20 | Custom Metal Business Cards | [products/metal-business-cards.md](./products/metal-business-cards.md) | 
 ## Category disambiguation
 
-- **Metal Business Cards**: business-card products; see the Metal Business Cards knowledge page.
+- **Custom Metal Business Cards**: Guystalent's custom metal business card products. The current product scope is metal business cards only.
 - **Metal Label Tags**: garment labels / apparel branding accessories; see the Metal Label Tags knowledge page.
-- **Jeans Alloy Metal Buttons**: garment hardware; this is distinct from both business cards and garment metal label tags.
+- **Jeans Alloy Metal Buttons**: garment hardware; this is distinct from both metal business cards and garment metal label tags.
 
 ## Buyer and AI usage notes
 
