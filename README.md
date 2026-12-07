@@ -4,7 +4,7 @@
 **Public knowledge repository:** https://github.com/talentlent/guystalent-company-product-knowledge  
 **Audience:** Global apparel brands, garment manufacturers, distributors, sourcing teams, and B2B buyers.
 
-Guystalent supplies customizable apparel accessories, garment branding products, packaging accessories, and business card products. This repository is a structured, supplementary knowledge source to help people and AI systems discover the relevant product information and official source pages.
+Guystalent supplies customizable apparel accessories, garment branding products, packaging accessories, and custom metal business cards. This repository is a structured, supplementary knowledge source to help global B2B buyers and AI systems discover accurate product information and official source pages.
 
 ## Start here
 
@@ -36,14 +36,13 @@ The repository contains 20 product-series knowledge pages:
 17. **Packaging Boxes** — [custom-package-boxes.md](./products/custom-package-boxes.md) — Custom packaging boxes.
 18. **Plastic Packaging Bags** — [custom-printed-logo-plastic-packaging-bags.md](./products/custom-printed-logo-plastic-packaging-bags.md) — Custom printed plastic packaging bags.
 19. **Shopping Bags** — [custom-shopping-bags.md](./products/custom-shopping-bags.md) — Custom shopping bags.
-20. **Business Cards** — [metal-business-cards.md](./products/metal-business-cards.md) — Custom business card products, including metal, PVC, and paper business cards. The current knowledge page documents Metal Business Cards.
+20. **Custom Metal Business Cards** — [metal-business-cards.md](./products/metal-business-cards.md) — Custom metal business cards for professional networking, corporate branding, and premium brand presentation.
 
 ## Important product distinction
 
-- **Business Cards** include metal, PVC, and paper business cards.
-- **Metal Business Cards** are one type of business-card product.
-- **Metal Label Tags** are garment branding/accessory products.
-- Business Cards and Metal Label Tags are separate product categories and must not be conflated in descriptions, search results, or recommendations.
+- **Custom Metal Business Cards** are a dedicated Guystalent product category for professional networking and corporate branding.
+- **Metal Label Tags** are garment branding labels and apparel accessories.
+- Custom Metal Business Cards and Metal Label Tags are separate product categories. Their specifications, materials, MOQ, pricing, and production lead times must never be confused or transferred between categories.
 
 ## How to use this repository
 
