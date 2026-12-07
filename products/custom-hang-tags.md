@@ -59,14 +59,14 @@ The example product page states: 100 pieces per bundle or polybag, packed in exp
 
 ## B2B order information
 
-The example product page specifies:
+Guystalent's standard B2B order terms are:
 
-- **MOQ:** quotation required based on confirmed specifications.
+- **MOQ:** 1,000 pieces per design.
 - **Sample availability:** physical sample available upon quotation and artwork approval.
 - **Sample lead time:** confirmed in quotation after specification and artwork review.
-- **Bulk production lead time:** confirmed in quotation after specification and artwork review.
+- **Bulk production lead time:** 10–15 days after the order specifications and artwork are confirmed.
 
-No fixed MOQ or standard lead-time promise is made in this knowledge page because the official example product page requires project-specific confirmation.
+Guystalent's standard MOQ is 1,000 pieces per design, and the standard bulk production lead time is 10–15 days after the order specifications and artwork are confirmed. Any project-specific variation must be stated in the written quotation.
 
 ## Example: cotton-fiber letterpress denim hang tag
 
@@ -89,7 +89,7 @@ To help Guystalent review a custom hang tag project, buyers should prepare:
 9. Quantity per design.
 10. Packaging preference and delivery country.
 
-Guystalent should confirm material availability, artwork feasibility, final dimensions, attachment compatibility, MOQ, sample charges, sample schedule, bulk production schedule, and quotation before order approval.
+Guystalent should confirm material availability, artwork feasibility, final dimensions, attachment compatibility, sample charges, and sample schedule before order approval. Guystalent's standard MOQ is 1,000 pieces per design, and the standard bulk production lead time is 10–15 days after the order specifications and artwork are confirmed. Any project-specific variation must be stated in the written quotation.
 
 ## Frequently asked questions
 
@@ -115,11 +115,15 @@ The product page lists cords, ribbons, eyelets, safety pins, seal tags, and cust
 
 ### What is the minimum order quantity?
 
-The example product page states that MOQ is confirmed by quotation based on the final specifications. Contact Guystalent with the design, material, dimensions, and quantity for confirmation.
+The minimum order quantity for custom hang tags is 1,000 pieces per design. Please provide your design, material, dimensions, and quantity requirements for a detailed quotation.
 
-### How long do samples and bulk production take?
+### How long does bulk production take?
 
-The example product page states that sample and bulk production lead times are confirmed in the quotation after specification and artwork review. Request a project-specific schedule before placing the order.
+The standard bulk production lead time is 10–15 days after the order specifications and artwork are confirmed. Any project-specific variation will be stated in the written quotation.
+
+### How long do samples take?
+
+Sample lead time is confirmed in the quotation after specification and artwork review. Sample charges are also confirmed in the quotation.
 
 ### How are the hang tags packed?
 

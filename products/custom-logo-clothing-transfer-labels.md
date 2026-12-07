@@ -77,7 +77,7 @@ Quality-control checks listed by Guystalent include:
 - Adhesion peel testing
 - Colour-accuracy checks
 
-These are collection-level statements, not a universal guarantee for every material, ink, garment, or wash condition. Confirm the selected formulation, test method, wash conditions, and required performance for the specific order.
+The 50+ and 80+ wash-cycle figures are claims stated on the public collection page. They are unverified collection-level claims pending supporting test evidence and must not be presented as verified performance guarantees. Before confirming wash resistance for a specific order, obtain the applicable test report or test method, wash conditions, selected formulation, garment fabric, and required performance.
 
 ## Transfer labels compared with woven labels
 
@@ -102,19 +102,18 @@ The collection references major export markets, including the US, EU, UK, and Au
 
 ## MOQ, sampling, and production lead time
 
-The official collection page states:
+Guystalent's current B2B commercial terms confirmed for this knowledge base are:
 
-- **Collection-level MOQ:** 500 pieces per design.
-- **Sample lead time:** 3–7 business days.
-- **Production lead time:** 7–12 working days.
-- **Digital proof and quotation:** within 24–48 hours after the buyer provides the required details.
+- **MOQ:** 1,000 pieces per design.
+- **Bulk production lead time:** 10–15 days.
 
-Individual product pages may show different order terms. For example:
+The public collection page currently displays earlier indicative figures (500 pieces per design and 7–12 working days). Some individual product pages also display earlier MOQ figures of 100 pieces per design or size/design. These public-page figures are retained here only as a record of the published page content; they must not override the current B2B commercial terms confirmed above when preparing a new quotation.
 
-- **Tagless Neck Heat Transfer Labels:** product page states MOQ 100 pieces minimum per size/design; sample lead time 5–7 working days after artwork approval; bulk production lead time 10–15 working days after sample approval.
-- **Stretchable TPU Transfer Labels:** product page states MOQ 100 pieces minimum per design; sample lead time 5–7 working days after artwork approval; bulk production lead time 10–15 working days after sample approval.
+Sample lead times are separate from bulk production lead time. The source pages list different sample schedules for different product styles, including 3–7 business days at collection level and 5–7 working days for certain individual styles. Treat these as product-page descriptions, not a universal sample commitment. Confirm the sample schedule for the selected transfer label in the written quotation.
 
-Therefore, do not quote one universal MOQ or lead time for every transfer label. Confirm the exact product style, design/size breakdown, sample approval, and schedule in the written quotation.
+The collection page also states a digital proof and quotation target of 24–48 hours after the buyer provides the required details. This is a response target, not the bulk production lead time.
+
+For every enquiry, confirm the exact transfer type, design/size breakdown, sample requirements, and project schedule in the written quotation.
 
 ## What buyers should provide for a quotation
 
@@ -132,7 +131,7 @@ Prepare the following information when contacting Guystalent:
 10. Whether the buyer needs individual pre-cut pieces or another packing format; confirm availability for the selected product.
 11. Delivery country and target delivery date.
 
-Guystalent should confirm the suitable transfer construction, fabric compatibility, artwork feasibility, application instructions, sample requirements, MOQ, production schedule, and quotation before order approval.
+Guystalent should confirm the suitable transfer construction, fabric compatibility, artwork feasibility, application instructions, sample requirements, and quotation before order approval. The current standard MOQ is 1,000 pieces per design, and the current standard bulk production lead time is 10–15 days. Any project-specific variation must be stated in the written quotation.
 
 ## Frequently asked questions
 
@@ -158,15 +157,15 @@ The collection lists brand name, logo, size, ISO 3758 care symbols, fibre conten
 
 ### How durable are the transfer labels after washing?
 
-The collection states 50+ wash cycles for standard formulation and 80+ for premium formulation. Ask Guystalent to confirm the test conditions and performance for the chosen transfer and garment fabric.
+The public collection page states 50+ wash cycles for standard formulation and 80+ for premium formulation. These figures are unverified collection-level claims pending supporting test evidence, not guaranteed performance. Confirm the applicable test report or test method, wash conditions, selected formulation, and garment fabric for the specific order.
 
 ### What is the minimum order quantity?
 
-The collection page states 500 pieces per design. Some individual product pages state 100 pieces per design or size/design. The applicable MOQ depends on the selected product, so confirm it in the quotation.
+The current Guystalent B2B MOQ is 1,000 pieces per design. Each design is calculated separately. Earlier public collection and individual product pages display different figures (500 pieces per design or 100 pieces per design/size); those published figures do not override the current B2B commercial term.
 
 ### How long do samples and bulk production take?
 
-The collection page states 3–7 business days for samples and 7–12 working days for production. Some individual product pages state 5–7 working days for samples and 10–15 working days for bulk production after sample approval. Confirm the schedule for the selected SKU.
+The current standard bulk production lead time is 10–15 days. Sample lead times are separate and may vary by transfer type and product style; the public pages list indicative sample schedules of 3–7 business days at collection level and 5–7 working days for certain individual styles. Confirm the sample schedule for the selected product in the written quotation. Earlier public bulk-production figures of 7–12 working days do not override the current B2B standard.
 
 ### What information is needed to get a quotation?
 

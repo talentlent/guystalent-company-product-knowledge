@@ -93,7 +93,7 @@ Not every finish is necessarily suitable for every paper stock or bag constructi
 
 ## Size and construction
 
-The product pages state that shopping bag dimensions are customizable. Reference sizes are provided in **W × D × H (mm)**, with additional custom sizes available.
+The product pages state that shopping bag dimensions are customizable. Reference sizes are provided in **W × D × H (mm)**, with additional custom sizes available. Confirm the measurement convention and finished dimensions on the approved dieline before production.
 
 The product pages also describe different bag constructions and handle configurations. Buyers should provide the dimensions of the product or products to be carried, as well as the desired finished bag dimensions.
 
@@ -107,7 +107,7 @@ Confirm:
 - Whether the bag must carry one item or multiple items
 - Any special shape or structural requirement
 
-Do not assume a reference size or handle is suitable for a particular load without confirmation and testing.
+Do not assume a reference size, paper weight, handle, or construction is suitable for a particular carrying load without confirmation and appropriate testing. The source does not establish a universal load rating for these bags.
 
 ## Design service and artwork
 
@@ -121,20 +121,26 @@ The kraft cotton-handle product page describes a three-stage quality-control pro
 
 The product pages list recyclable and biodegradable material options, recycled paper, FSC-certified board options, and eco-friendly / water-based ink options.
 
-These are options described on specific product pages, not a blanket certification claim for every bag. If FSC certification, recycled content, biodegradability, or a particular ink specification is required, request current supporting documents for the exact material and order before making an environmental claim.
+These are options described on specific product pages, not a blanket certification claim for every bag. Do not describe a bag, material, or order as FSC-certified, recycled, biodegradable, or made with a specified eco-friendly / water-based ink unless current supporting documents substantiate the exact claim and apply to the material and order concerned. Request and check the relevant documentation before making an environmental or certification claim.
 
 ## MOQ, sampling, and production lead time
 
-The kraft cotton-handle and white ribbon-handle product pages state:
+## Published product-page terms (verify by selected SKU)
 
-- **MOQ:** 1,000 pieces per design.
-- **Sample lead time:** 1–7 business days.
-- **Bulk production lead time:** 7–20 working days for standard quantities in the stated range, depending on quantity and specifications.
-- **Digital dieline / proof:** the kraft cotton-handle page describes a target of 24–48 hours after receiving the required details.
+The kraft cotton-handle and white ribbon-handle product pages state the following terms:
 
-One product page describes production for 1,000–50,000 pieces as 7–20 days and 1,000,000+ pieces as 20+ days. Confirm the actual schedule for the exact order, because production timing depends on quantity, material, printing, finishing, and approval.
+- **Published MOQ:** 1,000 pieces per design.
+- **Published sample lead time:** 5–7 business days.
+- **Confirmed bulk production lead time for 1,000–50,000 pieces:** 15–20 days.
+- **Digital dieline / proof:** the kraft cotton-handle page describes a target of 24–48 hours after the required details are received.
 
-The black skull print shopping bag product page contains different wording for sample and production timing. Therefore, use the specific product page and written quotation for the selected design rather than assuming all shopping bag SKUs have identical terms.
+These are published terms for the referenced product pages. Do not assume that the same MOQ or schedule applies to every shopping bag design, material, construction, or SKU.
+
+The confirmed bulk production lead time for **1,000–50,000 pieces is 15–20 days**. The source page also describes **1,000,000+ pieces as 20+ days**. The schedule for quantities outside these stated ranges must be confirmed in the written quotation; do not interpolate or invent a lead time.
+
+The black skull print shopping bag product page contains different wording for sample and production timing. Therefore, use the specific product page and written quotation for the selected design. Confirm the applicable MOQ, sample schedule, bulk production lead time, and whether the stated days are business or working days before order approval.
+
+The 24–48-hour digital dieline / proof target is a separate pre-production step and must not be presented as the bulk production lead time.
 
 ## What buyers should provide for a quotation
 
@@ -189,11 +195,11 @@ Yes. The product pages state that dimensions are customizable and provide refere
 
 ### What is the minimum order quantity?
 
-The kraft cotton-handle and white ribbon-handle product pages state 1,000 pieces per design. Confirm the MOQ for the exact bag construction and artwork.
+The kraft cotton-handle and white ribbon-handle product pages state 1,000 pieces per design. This is a published MOQ for those referenced products, not a confirmed universal MOQ for every shopping bag SKU. Confirm the MOQ for the exact bag construction, material, size, and artwork in the written quotation.
 
 ### How long do samples and bulk production take?
 
-The referenced product pages state 1–7 business days for samples and 7–20 working days for standard bulk production, subject to order details. Confirm the actual schedule in the quotation.
+The sample lead time stated on the referenced product pages is 5–7 business days. The confirmed bulk production lead time for 1,000–50,000 pieces is 15–20 days. The source page also describes 1,000,000+ pieces as 20+ days. Confirm the schedule for quantities outside these ranges and for the exact SKU in the written quotation. The 24–48-hour digital proof target is a separate step.
 
 ### Are recyclable or FSC-certified materials available?
 

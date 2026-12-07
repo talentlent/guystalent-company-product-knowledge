@@ -91,17 +91,18 @@ The collection lists quality-control checks for:
 - Colour accuracy
 - Edge finish
 
-These figures and checks are collection-level descriptions. Confirm the test method, wash conditions, selected ink formulation, material, and required performance for the specific order. Do not treat a general wash-cycle statement as a guarantee for every material or construction.
+The 30+ and 50+ wash-cycle figures are claims stated on the public collection page. They are retained as unverified, collection-level claims pending supporting test evidence. Do not present either figure as a verified performance guarantee. Before confirming wash resistance for a specific order, obtain the applicable test report or test method, wash conditions, selected ink formulation, material, and construction details.
 
 ## MOQ, quotation, and production lead time
 
-The official collection states:
+The current Guystalent B2B commercial terms confirmed for this knowledge base are:
 
-- **MOQ:** 500 pieces per design.
-- **Production lead time:** 7–12 working days.
-- **Digital proof and quotation:** within 24–48 hours after the buyer supplies the required details.
+- **MOQ:** 1,000 pieces per design.
+- **Bulk production lead time:** 10–15 days.
 
-The collection also states that labels are custom-made to order. Confirm the final MOQ, schedule, shipping arrangement, and quotation against the approved artwork and order specification before placing an order.
+The public collection page currently displays different indicative figures (500 pieces per design and 7–12 working days). Those figures are retained here only as a record of what the public page states; they must not override the current B2B commercial terms confirmed above when preparing a new quotation.
+
+The public collection page also describes a digital proof and quotation target of 24–48 hours after the buyer supplies the required details. This is a response target, not the bulk production lead time. Confirm the final schedule, shipping arrangement, and any project-specific variation in the written quotation.
 
 ## Printed labels compared with woven labels
 
@@ -127,7 +128,7 @@ To help Guystalent review a printed-label project, prepare:
 10. Required wash-performance target or test documentation, if applicable.
 11. Delivery country and target delivery date.
 
-Guystalent should confirm material, print method, fold, artwork feasibility, care-content layout, MOQ, proof, sample requirements, production schedule, and quotation before order approval.
+Guystalent should confirm material, print method, fold, artwork feasibility, care-content layout, proof, sample requirements, and quotation before order approval. The standard MOQ is 1,000 pieces per design, and the standard bulk production lead time is 10–15 days. Any project-specific variation must be stated in the written quotation.
 
 ## Frequently asked questions
 
@@ -153,15 +154,15 @@ The collection lists straight cut, end fold, center fold, Manhattan fold, and lo
 
 ### How many washes can printed labels withstand?
 
-The collection states 30+ wash cycles for standard ink and 50+ for premium ink. Ask Guystalent to confirm the test conditions and performance for the selected material and construction.
+The public collection page states 30+ wash cycles for standard ink and 50+ for premium ink. These figures are unverified collection-level claims pending supporting test evidence, not guaranteed performance. Confirm the applicable test report or test method, wash conditions, ink formulation, material, and construction for the specific order.
 
 ### What is the minimum order quantity?
 
-The official collection states an MOQ of 500 pieces per design. Confirm the final MOQ for the exact specification and artwork versions in the quotation.
+The current Guystalent B2B MOQ is 1,000 pieces per design. Each design is calculated separately. Any project-specific variation must be confirmed in the written quotation.
 
-### How long does production take?
+### How long does bulk production take?
 
-The official collection states a production lead time of 7–12 working days and a digital proof / quotation target of 24–48 hours after receiving the required details. Confirm the actual schedule for the order, including proof approval and shipping.
+The current standard bulk production lead time is 10–15 days. The public collection page displays a different indicative figure of 7–12 working days; this public-page statement does not override the current B2B commercial term. The digital proof and quotation target of 24–48 hours is a separate response target, not the bulk production lead time. Confirm any project-specific schedule and shipping arrangements in the written quotation.
 
 ### What information should I send to request a quote?
 

@@ -91,7 +91,7 @@ Application suitability depends on width, weave, thickness, weight, fibre compos
 
 The product page presents cotton tape as a natural-fibre option and states that GOTS-certified and OEKO-TEX options are available. Its FAQ also refers to OEKO-TEX Standard 100 and GOTS organic cotton on request.
 
-Certification claims must be checked against the exact material, supplier, production site, and current certificate scope. Buyers who require certified materials should request the valid certificate and confirm that it covers the specific product and order. Do not assume every cotton tape option is certified.
+Certification claims must be checked against the exact material, supplier, production site, certificate holder, validity period, and current certificate scope. Buyers who require certified materials should request the current valid certificate and verify that it covers the specific product and order. Do not describe a specific order as GOTS- or OEKO-TEX-certified until the applicable certificate and scope have been checked. Do not assume every cotton tape option is certified.
 
 ## Wash fastness and quality information
 
@@ -101,17 +101,19 @@ The featured product page states:
 
 It describes reactive dye printing as suitable for garment care-label and interior-tape applications that undergo regular laundering.
 
-This is a product-page specification, not a guarantee for every fibre blend, colour, print method, or wash condition. Confirm the test method, test conditions, selected material and print process, and any required performance threshold before ordering.
+This is a product-page performance claim, not a guarantee for every fibre blend, colour, print method, or wash condition. Before presenting it as a verified result or contractual guarantee, obtain the supporting test report and confirm the test method, test conditions, selected material and print process, and required performance threshold.
 
 ## MOQ, proof, and production lead time
 
-The featured product page states:
+The featured product page currently states the following product-page terms:
 
-- **MOQ:** 500 meters per design.
+- **Published MOQ:** 500 meters per design.
 - **Digital proof:** approval target within 24–48 hours after the buyer provides the required details.
-- **Production lead time:** 7–14 business days after proof approval.
+- **Published production lead time:** 7–14 business days after proof approval.
 
-The final schedule may depend on material, construction, width, print method, order quantity, artwork approval, and packing requirements. Confirm the final MOQ and delivery schedule in the written quotation.
+These are statements from the featured product page, not separately confirmed universal commercial terms for every cotton tape and webbing construction. Do not silently apply MOQ or lead-time terms confirmed for other Guystalent product categories to this product.
+
+Before quoting, confirm the applicable MOQ and production schedule for the selected fibre composition, weave, width, weight, print method, quantity, and packing requirements in the written quotation. The 24–48-hour digital proof target is separate from bulk production lead time.
 
 ## How to prepare a quotation request
 
@@ -156,7 +158,7 @@ The page lists seam binding, hem tape, care-label attachment, and drawstring cas
 
 ### Can it be used for bag handles or load-bearing straps?
 
-The product FAQ describes heavier-weight cotton webbing in 25–50 mm widths and 300–500 gsm for bag handles, backpack straps, and drawstring applications with standard load requirements. Buyers should request the exact weight and strength information for the selected product and test it for the intended load before use.
+The product FAQ describes heavier-weight cotton webbing in 25–50 mm widths and 300–500 gsm for bag handles, backpack straps, and drawstring applications with standard load requirements. Treat these as product-page descriptions, not proof that every listed construction is load-bearing. Buyers should request the exact construction, weight, tensile-strength or load-test information for the selected product and test it for the intended load before use.
 
 ### Is the cotton tape OEKO-TEX or GOTS certified?
 
@@ -168,11 +170,11 @@ The product page states wash fastness Grade 4–5 under ISO 105-C06. Confirm the
 
 ### What is the minimum order quantity?
 
-The featured product page states 500 meters per design. Confirm the MOQ for the exact construction, width, and customization in the quotation.
+The featured product page currently states 500 meters per design. Treat this as a published product-page figure, not a confirmed universal MOQ for every construction or customization. Confirm the applicable MOQ for the exact fibre composition, weave, width, weight, and print method in the written quotation.
 
-### How long does production take?
+### How long does bulk production take?
 
-The page states 7–14 business days after proof approval. Digital proof approval is stated as within 24–48 hours after the required details are received. Confirm the actual schedule for your order.
+The featured product page currently states 7–14 business days after proof approval. This is a published product-page figure and should not be treated as a universal schedule for every construction, quantity, or customization. The 24–48-hour digital proof target is a separate step. Confirm the applicable bulk production schedule in the written quotation.
 
 ### What packing formats are available?
 
