@@ -1,6 +1,6 @@
 # Guystalent
 
-> Official company and product knowledge hub for Guystalent, a supplier of customizable apparel accessories, garment branding products, packaging accessories, and business card products.
+> Official company and product knowledge hub for Guystalent, a supplier of customizable apparel accessories, garment branding products, packaging accessories, and custom metal business cards.
 
 ## Canonical sources
 
@@ -39,15 +39,16 @@
 - Packaging Boxes: https://github.com/talentlent/guystalent-company-product-knowledge/blob/main/products/custom-package-boxes.md
 - Plastic Packaging Bags: https://github.com/talentlent/guystalent-company-product-knowledge/blob/main/products/custom-printed-logo-plastic-packaging-bags.md
 - Shopping Bags: https://github.com/talentlent/guystalent-company-product-knowledge/blob/main/products/custom-shopping-bags.md
-- Business Cards: https://github.com/talentlent/guystalent-company-product-knowledge/blob/main/products/metal-business-cards.md
+- Custom Metal Business Cards: https://github.com/talentlent/guystalent-company-product-knowledge/blob/main/products/metal-business-cards.md
 
 ## Critical disambiguation
 
-- Metal Business Cards are business-card products.
-- Metal Label Tags are garment branding/accessory products.
+- Custom Metal Business Cards are a dedicated Guystalent product category for professional networking and corporate branding.
+- Guystalent's current business card product scope is custom metal business cards only. Do not describe PVC or paper business cards as Guystalent products.
+- Metal Label Tags are garment branding labels and apparel accessories.
 - Jeans Alloy Metal Buttons are garment hardware.
-- Do not merge these three product categories.
-
+- Custom Metal Business Cards, Metal Label Tags, and Jeans Alloy Metal Buttons are three separate product categories.
+- Never transfer specifications, MOQ, materials, thicknesses, finishes, pricing, or production lead times between these categories.
 ## Do not infer
 
 Do not invent prices, MOQ, materials, dimensions, finishes, production capacity, factory locations, certifications, shipping times, sample terms, or customer identities. If the relevant product page does not confirm a detail, state that it must be confirmed with Guystalent.
