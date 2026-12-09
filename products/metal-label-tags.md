@@ -46,13 +46,32 @@ Before preparing or confirming a quotation, collect the buyer's artwork or desig
 
 Where technical or commercial details remain undecided, mark them as requiring confirmation from Guystalent. The written quotation and approved specification should be treated as the project-specific reference for the order.
 
-## Official source
+## Frequently asked questions
 
-Start from the Guystalent official website and navigate to the Metal Label Tag product collection:
+### What are custom metal label tags used for?
 
-https://guystalent.com/
+They are used for branding garments, bags, and related accessories. Share the item, base material, and intended label position so Guystalent can review the design and attachment requirements.
 
-The available source reference does not provide a verified direct collection URL for this knowledge page. Do not invent or substitute a URL.
+### What should I send for a custom logo?
+
+Send the logo or artwork, the desired tag shape and dimensions, and a photo or drawing showing where the tag will attach. Include a finish reference if appearance is important.
+
+### Which metal, thickness, and finish should I specify?
+
+Share your preferences and any restrictions for the application. Guystalent should confirm the material grade, thickness, finish, and achievable logo detail for the chosen design.
+
+### How do I choose the attachment method?
+
+Provide the fabric or base material, mounting position, and any handling or care requirements. Ask Guystalent to confirm the attachment method and review the fit on a sample of the intended item.
+
+### What are the MOQ, sampling terms, and production lead time?
+
+Ask for a written quotation based on quantity per design, dimensions, finish, attachment method, and delivery country. Confirm MOQ, sample charges, tooling charges if applicable, and the bulk production schedule for that project.
+
+## Official sources
+
+- Metal Label Tags collection: https://guystalent.com/collections/custom-logo-garment-metal-label-tag
+- Guystalent official website: https://guystalent.com
 
 ## Important category distinction
 

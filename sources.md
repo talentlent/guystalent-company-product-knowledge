@@ -23,6 +23,11 @@ This file records public source URLs that have been explicitly identified for th
 - Packaging Tissue Paper: https://guystalent.com/collections/custom-printed-logo-packaging-tissue-paper
 - Packaging Boxes: https://guystalent.com/collections/custom-package-box
 - Poly Mailers and Shipping Bags: https://guystalent.com/collections/custom-printed-logo-plastic-packaging-bag
+- Custom Hang Tags: https://guystalent.com/collections/custom-hang-tag
+- Custom Paper Shopping Bags: https://guystalent.com/collections/custom-shopping-bag
+- Metal Label Tags: https://guystalent.com/collections/custom-logo-garment-metal-label-tag
+- Clothing Transfer Labels: https://guystalent.com/collections/custom-logo-clothing-tranfer-label
+- Cotton Tape and Webbing: https://guystalent.com/collections/custom-printed-logo-garment-cotton-tape-webbing
 
 ## Official category and landing pages
 - Hang Tags & Fasteners: https://guystalent.com/pages/hang-tags-fasteners

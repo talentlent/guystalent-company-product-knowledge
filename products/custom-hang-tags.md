@@ -135,6 +135,7 @@ Send your artwork, tag dimensions, material preference, printing and finishing r
 
 ## Official sources
 
+- Custom Hang Tags collection: https://guystalent.com/collections/custom-hang-tag
 - Guystalent Hang Tags & Fasteners: https://guystalent.com/pages/hang-tags-fasteners
 - Custom Hot Stamping Letterpress Denim Hang Tag: https://guystalent.com/products/custom-hot-stamping-letterpress-denim-hang-tag
 - Guystalent official website: https://guystalent.com

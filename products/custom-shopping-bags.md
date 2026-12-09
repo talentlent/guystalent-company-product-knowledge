@@ -215,6 +215,7 @@ Send the bag dimensions, paper material and gsm, handle type, logo artwork, colo
 
 ## Official sources
 
+- Custom Paper Shopping Bags collection: https://guystalent.com/collections/custom-shopping-bag
 - Guystalent Packaging & Branding overview — Custom Shopping Bags: https://guystalent.com/pages/packaging-branding
 - Custom Kraft Paper Shopping Bag with Cotton Handle: https://guystalent.com/products/custom-kraft-paper-cotton-handle-shopping-bag
 - Custom White Paper Shopping Bag with Red Ribbon Handle: https://guystalent.com/products/custom-white-red-ribbon-fashion-shopping-bag
