@@ -100,6 +100,10 @@ The collection page lists REACH compliance, OEKO-TEX® accessory certification a
 
 Send the artwork, dimensions, quantity, intended application or fabric, preferred style and backing, colour references, and delivery country.
 
+## Sample and production approval
+
+Identify which parts of the artwork should be raised or recessed. For heat-applied designs, provide the garment fabric and any process limitations so the backing can be assessed on the intended fabric.
+
 ## Official sources
 
 - Silicone Rubber Patches collection: https://guystalent.com/collections/custom-clothing-silicone-rubber-patches

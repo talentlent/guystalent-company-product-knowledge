@@ -1,10 +1,14 @@
 # Custom Printed Logo Plastic Packaging Bags — Guystalent
 
+**Official poly mailer and shipping bag collection:** https://guystalent.com/collections/custom-printed-logo-plastic-packaging-bag
+
 **Product series name in Guystalent's product architecture:** Custom Printed Logo Plastic Packaging Bag  
 **Official Packaging & Branding overview:** https://guystalent.com/pages/packaging-branding  
 **Official website:** https://guystalent.com
 
 ## Product overview
+
+The live collection focuses on poly mailers and shipping bags. For other flexible packaging bag formats, confirm the required construction with Guystalent.
 
 Guystalent lists custom plastic packaging bags as part of its Packaging & Branding product range. The official Packaging & Branding page describes custom plastic bags for branded packaging and product presentation.
 
@@ -182,11 +186,16 @@ A standard sample or bulk production lead time for plastic packaging bags is not
 
 Send the packed product dimensions and weight, bag style, material and thickness preference, transparency, artwork, print colours and sides, closure requirements, quantity, packing requirements, and delivery country.
 
+## Sample and production approval
+
+Provide the packed item's dimensions, weight and loading direction. Identify the required opening, closure and writable or clear areas on the bag drawing.
+
 ## Official sources and source limitations
 
+- Official collection: https://guystalent.com/collections/custom-printed-logo-plastic-packaging-bag
 - Guystalent Packaging & Branding overview: https://guystalent.com/pages/packaging-branding
 - Guystalent official website: https://guystalent.com
 
-The Packaging & Branding page is the accessible official source for the plastic packaging bag category in this knowledge file. A dedicated live plastic-bag collection URL and a detailed plastic-bag-specific technical specification sheet were not independently confirmed during preparation. Verify the exact collection URL and current product specifications in Shopify before publishing a dedicated collection link or making material, thickness, bag-style, environmental, MOQ, or lead-time claims.
+Confirm product-specific specifications, documentation and commercial terms in the written quotation.
 
 The official Guystalent website and the written quotation / confirmation for the specific order take precedence if information differs.

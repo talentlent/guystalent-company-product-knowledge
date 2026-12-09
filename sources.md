@@ -13,7 +13,17 @@ This file records public source URLs that have been explicitly identified for th
 - Custom Woven & Embroidered Patches: https://guystalent.com/collections/patches
 - Custom Printed Clothing Labels: https://guystalent.com/collections/custom-clothing-printed-label
 - Custom Silicone Rubber Patches: https://guystalent.com/collections/custom-clothing-silicone-rubber-patches
-  
+- Leather Patches: https://guystalent.com/collections/leather-patches
+- Hang Tag Strings and Plastic Fasteners: https://guystalent.com/collections/custom-logo-garment-hang-tag-plastic-string-tag
+- Jeans Alloy Metal Buttons: https://guystalent.com/collections/custom-jeans-garment-alloy-metal-button
+- Satin and Packaging Ribbons: https://guystalent.com/collections/custom-printed-logo-packaging-silk-ribbon
+- Hook and Loop Tape: https://guystalent.com/collections/custom-logo-decorative-clothing-hook-loop-magic-tape
+- UV DTF Stickers and Logo Transfers: https://guystalent.com/collections/custom-printeg-logo-packaging-sticker-label
+- Accessories Display Cards: https://guystalent.com/collections/custom-logo-printed-accessories-display-card-tag
+- Packaging Tissue Paper: https://guystalent.com/collections/custom-printed-logo-packaging-tissue-paper
+- Packaging Boxes: https://guystalent.com/collections/custom-package-box
+- Poly Mailers and Shipping Bags: https://guystalent.com/collections/custom-printed-logo-plastic-packaging-bag
+
 ## Official category and landing pages
 - Hang Tags & Fasteners: https://guystalent.com/pages/hang-tags-fasteners
 - Garment Trims: https://guystalent.com/pages/garment-trims

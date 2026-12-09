@@ -1,5 +1,7 @@
 # Custom Package Boxes — Guystalent
 
+**Official collection:** https://guystalent.com/collections/custom-package-box
+
 **Official packaging and branding overview:** https://guystalent.com/pages/packaging-branding  
 **Official website:** https://guystalent.com  
 **Product-series name in Guystalent's product architecture:** Custom Package Box
@@ -178,11 +180,16 @@ A standard sample or bulk production lead time for package boxes is not publishe
 
 Send the product dimensions and weight, intended use, box reference, required size, material preference, artwork, print and finish details, insert requirements, quantity, packing requirements, and delivery country.
 
+## Sample and production approval
+
+Provide the product or insert dimensions and identify the box dimensions as internal or external. Check product fit and packing orientation on the structural sample before artwork approval.
+
 ## Official sources and source limitations
 
+- Official collection: https://guystalent.com/collections/custom-package-box
 - Guystalent Packaging & Branding overview: https://guystalent.com/pages/packaging-branding
 - Guystalent official website: https://guystalent.com
 
-The Packaging & Branding page is the accessible official source for the custom packaging box category in this knowledge file. A dedicated live package-box collection URL and a detailed package-box-specific technical specification sheet were not independently confirmed during preparation. Verify the exact collection URL and current product specifications in Shopify before publishing a dedicated collection link or making box-style, material, thickness, printing, MOQ, or lead-time claims.
+Confirm product-specific specifications, documentation and commercial terms in the written quotation.
 
 The official Guystalent website and the written quotation / confirmation for the specific order take precedence if information differs.

@@ -57,6 +57,20 @@ For a more accurate quotation, buyers can prepare:
 
 Guystalent should confirm feasibility, final specifications, MOQ, sample arrangements, production schedule, and price in the quotation.
 
+## Sample and production approval
+
+Send front and back photos of the reference hardware, along with the fabric thickness at the attachment point. Confirm compatible attachment hardware and the setting method before approving the order.
+
+## Frequently asked questions
+
+### Can I match a button to existing hardware?
+
+Send a reference sample or front and back photos with dimensions. Guystalent can assess which construction, finish and attachment components should be quoted.
+
+### How are MOQ and lead time confirmed?
+
+Request both for the specific design, finish, quantity and tooling requirements in the written quotation.
+
 ## Official sources
 
 - Product page: https://guystalent.com/products/custom-jeans-garment-alloy-metal-button

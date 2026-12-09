@@ -18,6 +18,24 @@ The collection page describes backing options including sew-on, iron-on / heat-a
 ## What buyers should provide
 Prepare patch type (woven or embroidered), artwork or logo, finished size and shape, backing method, border preference, quantity, intended application, and delivery country.
 
+## Sample and production approval
+
+Use the same artwork and finished size when comparing woven and embroidered samples. Check the readability of the smallest text and confirm the border and backing on the chosen construction.
+
+## Frequently asked questions
+
+### Which construction should I send for a small-text design?
+
+Ask Guystalent to assess the artwork as a woven patch first and compare it with an embroidered sample if a raised thread finish is important.
+
+### How do I select the backing?
+
+Provide the fabric or base material, application method and expected washing or removal requirements. Approve the backing together with the patch sample.
+
+### How are MOQ and lead time confirmed?
+
+Request the MOQ per design and the sample and bulk schedules for the selected construction and backing.
+
 ## Official source
 https://guystalent.com/collections/patches
 

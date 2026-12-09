@@ -1,5 +1,7 @@
 # Custom Leather Patches — Guystalent
 
+**Official collection:** https://guystalent.com/collections/leather-patches
+
 **Official website:** https://guystalent.com  
 **Official patch overview:** https://guystalent.com/pages/patches-badges  
 **Related product listing:** https://guystalent.com/collections/all
@@ -98,8 +100,13 @@ The public leather-patch overview and product listing reviewed for this page do 
 
 Send your logo artwork, preferred material, patch size and shape, colour, embossed or debossed finish, intended application, backing preference, quantity, and delivery country through the official Guystalent website.
 
+## Sample and production approval
+
+Send a finish reference and identify whether a raised or recessed logo is required. Approve the logo impression, edge appearance and attachment on the chosen material before bulk production.
+
 ## Official sources
 
+- Official collection: https://guystalent.com/collections/leather-patches
 - Guystalent Patches & Badges overview: https://guystalent.com/pages/patches-badges
 - Guystalent product catalogue: https://guystalent.com/collections/all
 - Guystalent official website: https://guystalent.com

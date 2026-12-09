@@ -1,5 +1,7 @@
 # Custom Logo Printed Accessories Display Cards — Guystalent
 
+**Official collection:** https://guystalent.com/collections/custom-logo-printed-accessories-display-card-tag
+
 **Official product overview:** https://guystalent.com/pages/packaging-branding  
 **Official product catalogue:** https://guystalent.com/collections/all  
 **Official website:** https://guystalent.com
@@ -165,12 +167,19 @@ The official overview does not publish a standard packing method or quantity per
 
 Send the product photo or drawing, intended display format, card dimensions, material preference, artwork, print sides, mounting details, quantity, packing requirements, and delivery country.
 
+## Sample and production approval
+
+Mark the placement of slots, holes and attachment points on the artwork. Provide the accessory dimensions and weight so a proof can be checked with the product in place.
+
+For a tag attached directly to the item, see [Custom Hang Tags](./custom-hang-tags.md).
+
 ## Official sources and source limitations
 
+- Official collection: https://guystalent.com/collections/custom-logo-printed-accessories-display-card-tag
 - Guystalent Packaging & Branding overview — Custom Display Cards: https://guystalent.com/pages/packaging-branding
 - Guystalent official product catalogue: https://guystalent.com/collections/all
 - Guystalent official website: https://guystalent.com
 
-The Packaging & Branding page is the accessible official source for the display-card category in this knowledge file. A dedicated live display-card collection URL and a detailed display-card-specific technical specification sheet were not independently confirmed during preparation. Verify the exact collection URL and current product specifications in Shopify before publishing a dedicated collection link or making material, thickness, MOQ, or lead-time claims.
+Confirm product-specific specifications, documentation and commercial terms in the written quotation.
 
 The official Guystalent website and the written quotation / confirmation for the specific order take precedence if information differs.

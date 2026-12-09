@@ -1,5 +1,7 @@
 # Custom Logo Clothing Hook & Loop Magic Tape — Guystalent
 
+**Official collection:** https://guystalent.com/collections/custom-logo-decorative-clothing-hook-loop-magic-tape
+
 **Product series name in Guystalent's product architecture:** Custom Logo Clothing Hook & Loop Magic Tape  
 **Official garment trims overview:** https://guystalent.com/pages/garment-trims  
 **Official website:** https://guystalent.com  
@@ -148,13 +150,18 @@ Provide the intended application, hook / loop side requirements, width, length, 
 
 No. Hook-and-loop tape is the fastening material itself, while a hook-and-loop logo patch is a finished badge or emblem with hook backing. Guystalent lists these as separate product examples. Specifications for a finished patch should not be treated as specifications for continuous tape.
 
+## Sample and production approval
+
+Specify hook, loop or both, the required width and supply format, and the surface each side attaches to. If the tape mates with an existing component, send that component or its specification.
+
 ## Official sources and source limitations
 
+- Official collection: https://guystalent.com/collections/custom-logo-decorative-clothing-hook-loop-magic-tape
 - Guystalent Garment Trims overview — Custom Hook and Loop Fasteners: https://guystalent.com/pages/garment-trims
 - Guystalent official website and product-category navigation: https://guystalent.com
 - Related finished product — Custom Hook and Loop Woven Patch: https://guystalent.com/products/custom-hook-and-loop-backing-woven-patch
 - Related finished product — Hook and Loop Silicone Patches: https://guystalent.com/products/custom-silicone-patches-gt-srp-20261025-13
 
-The product-series name is taken from Guystalent's product architecture. A dedicated live collection URL and a detailed standalone specification sheet for the continuous hook-and-loop tape category were not independently confirmed during preparation. Verify the collection URL and exact product specifications in Shopify before publishing links or making product claims.
+Confirm product-specific specifications, documentation and commercial terms in the written quotation.
 
 The official Guystalent website and the written quotation / confirmation for the specific order take precedence if information differs.

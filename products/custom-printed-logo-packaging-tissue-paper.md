@@ -1,5 +1,7 @@
 # Custom Printed Logo Packaging Tissue Paper — Guystalent
 
+**Official collection:** https://guystalent.com/collections/custom-printed-logo-packaging-tissue-paper
+
 **Official Packaging & Branding overview:** https://guystalent.com/pages/packaging-branding  
 **Official website:** https://guystalent.com  
 **Product category name in Guystalent's website navigation:** Wrapping Tissue Paper
@@ -172,11 +174,16 @@ A standard tissue paper sample or bulk production lead time is not published on 
 
 Send the artwork, intended use, sheet size, paper colour and GSM preference, print colours, repeat layout, quantity, packing requirements, any special material requirements, and delivery country.
 
+## Sample and production approval
+
+Specify the finished sheet size and logo repeat. Review the colour and print appearance on a sample of the selected paper, especially when it will sit directly against the product.
+
 ## Official sources and source limitations
 
+- Official collection: https://guystalent.com/collections/custom-printed-logo-packaging-tissue-paper
 - Guystalent Packaging & Branding overview — Custom Printed Tissue Paper: https://guystalent.com/pages/packaging-branding
 - Guystalent official website: https://guystalent.com
 
-The Packaging & Branding page is the accessible official source for the tissue-paper category in this knowledge file. The homepage navigation identifies the category as **Wrapping Tissue Paper**. A dedicated live tissue-paper collection URL and a detailed tissue-paper-specific technical specification sheet were not independently confirmed during preparation. Verify the exact collection URL and current product specifications in Shopify before publishing a dedicated collection link or making paper weight, material, certification, MOQ, or lead-time claims.
+Confirm product-specific specifications, documentation and commercial terms in the written quotation.
 
 The official Guystalent website and the written quotation / confirmation for the specific order take precedence if information differs.

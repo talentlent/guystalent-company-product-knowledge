@@ -1,10 +1,14 @@
 # Custom Printed Logo Packaging Sticker Labels — Guystalent
 
+**Official UV DTF sticker and logo transfer collection:** https://guystalent.com/collections/custom-printeg-logo-packaging-sticker-label
+
 **Official packaging and branding overview:** https://guystalent.com/pages/packaging-branding  
 **Official product catalogue:** https://guystalent.com/collections/all  
 **Official website:** https://guystalent.com
 
 ## Product overview
+
+The live collection focuses on UV DTF stickers and logo transfers. For other packaging sticker or label constructions, use the Packaging & Branding overview and confirm the material and application method with Guystalent.
 
 Guystalent lists **Custom Printed Sticker Labels** as part of its packaging and branding product range. The official Packaging & Branding page describes these products as custom logo stickers and packaging labels for product identification, branding, and packaging decoration.
 
@@ -159,12 +163,17 @@ A standard sample or bulk production lead time for packaging sticker labels is n
 
 Send the artwork, sticker purpose, dimensions, shape, quantity, application surface, adhesive requirement, exposure conditions, print colours, finish, supply format, and delivery country.
 
+## Sample and production approval
+
+Send a sample of the actual application surface. Specify whether the label must peel cleanly, stay in place or withstand particular storage conditions so the adhesive can be evaluated.
+
 ## Official sources and source limitations
 
+- Official collection: https://guystalent.com/collections/custom-printeg-logo-packaging-sticker-label
 - Guystalent Packaging & Branding overview: https://guystalent.com/pages/packaging-branding
 - Guystalent official product catalogue: https://guystalent.com/collections/all
 - Guystalent official website: https://guystalent.com
 
-The Packaging & Branding page is the accessible official source for the sticker-label category in this knowledge file. A dedicated live sticker collection URL and a detailed sticker-specific technical specification sheet were not independently confirmed during preparation. Verify the exact collection URL and current product specifications in Shopify before publishing a dedicated collection link or making material, adhesive, durability, MOQ, or lead-time claims.
+Confirm product-specific specifications, documentation and commercial terms in the written quotation.
 
 The official Guystalent website and the written quotation / confirmation for the specific order take precedence if information differs.

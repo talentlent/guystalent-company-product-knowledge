@@ -1,11 +1,14 @@
 # Custom Printed Logo Packaging Silk Ribbon — Guystalent
 
 **Product series name in Guystalent's product architecture:** Custom Printed Logo Packaging Silk Ribbon  
-**Proposed collection URL from the product-series naming:** https://guystalent.com/collections/custom-printed-logo-packaging-silk-ribbon  
+**Official satin and packaging ribbon collection:** https://guystalent.com/collections/custom-printed-logo-packaging-silk-ribbon
+
 **Official packaging and branding overview:** https://guystalent.com/pages/packaging-branding  
 **Official website:** https://guystalent.com
 
 ## Product overview
+
+The live collection is titled Custom Printed Satin & Packaging Ribbon. Specify the fibre separately when sourcing natural silk or another textile.
 
 Guystalent lists Silk Ribbon as one of its product categories on the official website. The Packaging & Branding page describes the related offering as **Custom Printed Logo Ribbons** for gift packaging, clothing brands, retail presentation, and promotional applications.
 
@@ -157,12 +160,16 @@ A specific standard production lead time for custom printed logo ribbons is not 
 
 Send your logo, material preference, width, base colour, print colours, repeat spacing, print side, total quantity, roll length, packing preference, and delivery country.
 
+## Sample and production approval
+
+Specify the finished width, logo repeat spacing, print side and roll length. Confirm the ribbon fibre and surface with the approved sample.
+
 ## Official sources and source limitations
 
 - Guystalent Packaging & Branding overview: https://guystalent.com/pages/packaging-branding
 - Guystalent official website and product-category navigation: https://guystalent.com
-- Product-series collection path recorded in Guystalent's product architecture: https://guystalent.com/collections/custom-printed-logo-packaging-silk-ribbon
+- Official collection: https://guystalent.com/collections/custom-printed-logo-packaging-silk-ribbon
 
-The Packaging & Branding page is the accessible official source for the ribbon category in this knowledge file. The collection URL recorded above could not be independently retrieved during preparation. Verify that URL and the current collection contents in Shopify before treating it as a live destination.
+Confirm fibre, construction, printing and commercial terms for the selected ribbon in the written quotation.
 
 The official Guystalent website and the written quotation / confirmation for the specific order take precedence if information differs.

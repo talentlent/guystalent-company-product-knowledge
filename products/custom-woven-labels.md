@@ -27,6 +27,20 @@ The official page also describes MOQ, sampling, production lead time, and qualit
 ## What buyers should provide
 Prepare artwork or logo file, label type and intended garment position, finished dimensions, weave preference if known, fold style, thread colors or Pantone references, quantity, and delivery country.
 
+## Sample and production approval
+
+Give both the cut size and the visible size after folding. Mark the sewing allowance and any text that must stay clear of the fold.
+
+## Frequently asked questions
+
+### What dimensions should I provide for a folded woven label?
+
+Send a drawing showing the cut size, visible size and fold placement. Include the area that will sit inside the seam.
+
+### How are MOQ and lead time confirmed?
+
+Provide quantity by design and finished construction. Ask for the applicable MOQ, sample schedule and production lead time in the written quotation.
+
 ## Official source
 https://guystalent.com/collections/custom-woven-label
 

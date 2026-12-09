@@ -1,5 +1,7 @@
 # Custom Logo Garment Hang Tag Plastic String Tags — Guystalent
 
+**Official collection:** https://guystalent.com/collections/custom-logo-garment-hang-tag-plastic-string-tag
+
 **Official Hang Tags & Fasteners page:** https://guystalent.com/pages/hang-tags-fasteners  
 **Official website:** https://guystalent.com  
 **Related product category:** https://guystalent.com/collections/all
@@ -102,8 +104,15 @@ The public Hang Tags & Fasteners page does not specify a fixed MOQ or production
 
 Send a reference image, string material, length and colour, preferred locking style, logo requirements, quantity, whether paper hang tags are also needed, packaging preference, and delivery country.
 
+## Sample and production approval
+
+Provide the hang-tag hole diameter and the finished loop length. Review a sample with the actual tag and attachment point to check fit and closure.
+
+For the printed tag itself, see [Custom Hang Tags](./custom-hang-tags.md).
+
 ## Official source
 
+- Official collection: https://guystalent.com/collections/custom-logo-garment-hang-tag-plastic-string-tag
 - Guystalent Hang Tags & Fasteners: https://guystalent.com/pages/hang-tags-fasteners
 - Guystalent official website: https://guystalent.com
 
